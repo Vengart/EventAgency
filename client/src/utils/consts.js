@@ -1,0 +1,6 @@
+export const ADMIN_ROUTE = '/admin'
+export const LOGIN_ROUTE = '/login'
+export const REGISTRATION_ROUTE = '/registration'
+export const MAIN_PAGE_ROUTE = '/'
+export const NOTIFY_ROUTE = '/notify'
+export const GLOBALEVENT_ROUTE = '/global_event'
